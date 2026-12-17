@@ -1,0 +1,70 @@
+{
+  "view": {
+    "type": "view.list",
+    "items": [
+      {
+        "type": "view.link",
+        "content": {
+          "type": "data.input",
+          "path": "object_to_evaluate"
+        },
+        "label": "Сайт для проверки",
+        "url": {
+          "type": "data.input",
+          "path": "object_to_evaluate"
+        }
+      },
+      {
+        "type": "field.radio-group",
+        "validation": {
+          "type": "condition.required"
+        },
+        "label": "Оцените сайт",
+        "options": [
+          {
+            "label": "Работает",
+            "value": "ok",
+            "hint": "Сайт открывается и функционирует корректно."
+          },
+          {
+            "label": "Не работает",
+            "value": "bad",
+            "hint": "Сайт не открывается, недоступен или работает некорректно."
+          }
+        ],
+        "data": {
+          "type": "data.output",
+          "path": "result"
+        }
+      }
+    ]
+  },
+  "plugins": [
+    {
+      "1": {
+        "type": "action.set",
+        "data": {
+          "type": "data.output",
+          "path": "result"
+        },
+        "payload": "ok"
+      },
+      "2": {
+        "type": "action.set",
+        "data": {
+          "type": "data.output",
+          "path": "result"
+        },
+        "payload": "bad"
+      },
+      "type": "plugin.hotkeys"
+    },
+    {
+      "type": "plugin.toloka",
+      "layout": {
+        "kind": "scroll",
+        "taskWidth": 500
+      }
+    }
+  ]
+}

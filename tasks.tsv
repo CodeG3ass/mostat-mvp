@@ -1,0 +1,8 @@
+INPUT:object_to_evaluate	GOLDEN:result	HINT:text
+http://homeservice-qwiz.ru	ok	Оцените, работает ли сайт
+http://eviknsk126.ru/	bad	Оцените, работает ли сайт
+https://vk.com/detskayaodezdamsk	ok	Оцените, работает ли сайт
+http://zobovsaha.ru/	bad	Оцените, работает ли сайт
+https://www.elit-dom.center/	ok	Оцените, работает ли сайт
+http://joyteddy.ru	bad	Оцените, работает ли сайт
+http://kasparov.clinic	ok	Оцените, работает ли сайт
